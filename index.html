@@ -5,22 +5,18 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Fitness App</title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <article class="workout-card">
             <header class="header">
-                <h1 class="workout-card-name">Full Body Strength</h1>
-                <p class="workout-card-minutes">45 min</p>
+                <h1 class="workout-card-name" id="workout-name"></h1>
+                <p class="workout-card-minutes" id="workout-minutes"></p>
             </header>
 
-            <h1 class="workout-card-subtitle">Exercises</h1>
-            <u class="workout-card-exercises">
-                <li>Barbell Squat</li>
-                <li>Bench Press</li>
-                <li>Bent-Over Row</li>
-                <li>Overhead Press</li>
-                <li>Plank</li>
-            </u>
+            <h2 class="workout-card-subtitle">Exercises</h2>
+            <ul class="workout-card-exercises" id="workout-exercises"></ul>
+            <p class="workout-card-summary" id="workout-summary"></p>
         </article>
     </body>
 </html>

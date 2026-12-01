@@ -43,7 +43,7 @@ body {
     color: #6b7280;
 }
 
-.workout-card__subtitle {
+.workout-card-subtitle {
     margin: 0 0 0.5rem;
     font-size: 0.75rem;
     text-transform: uppercase;
@@ -60,4 +60,12 @@ body {
     padding: 0.6rem 0;
     border-top: 1px solid #e5e7eb;
     list-style: none;
+}
+
+.workout-card-summary {
+    margin: 1rem 0 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e5e7eb;
+    font-size: 0.875rem;
+    color: #6b7280;
 }
